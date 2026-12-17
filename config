@@ -1,0 +1,50 @@
+# Gruber Darker for swaylock-effects, from the palette of blazkowolf/gruber-darker.nvim.
+# Install it as ~/.config/swaylock/config. It needs swaylock-effects for the
+# blur, vignette and clock options.
+
+# Blurred screenshot as background
+screenshots
+effect-blur=7x5
+effect-vignette=0.3:0.5
+
+font=JetBrainsMono Nerd Font
+
+# Clock
+clock
+timestr=[%H:%M]
+datestr=[ %a, %d %b ]
+
+indicator
+indicator-radius=60
+indicator-thickness=6
+
+# Ring: dark border, yellow while verifying, red on a wrong password
+ring-color=453d41
+ring-ver-color=ffdd33
+ring-wrong-color=f43841
+ring-clear-color=453d41
+
+# Key press highlight on the ring
+key-hl-color=ffdd33
+bs-hl-color=e4e4e4
+
+# Inside of the indicator, translucent background
+inside-color=18181899
+inside-ver-color=28282899
+inside-wrong-color=18181899
+inside-clear-color=18181899
+
+# Text
+text-color=e4e4e4
+text-ver-color=e4e4e4
+text-wrong-color=e4e4e4
+text-clear-color=e4e4e4
+
+# No line between the ring and the inside
+line-color=00000000
+line-ver-color=00000000
+line-wrong-color=00000000
+line-clear-color=00000000
+
+show-failed-attempts
+daemonize
