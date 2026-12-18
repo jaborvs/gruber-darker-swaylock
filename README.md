@@ -29,6 +29,7 @@ Run `swaylock` to try it. The config sets `daemonize`, so swaylock forks once th
 - [gruber-darker-rofi](https://github.com/jaborvs/gruber-darker-rofi): the launcher.
 - [gruber-darker-omp](https://github.com/jaborvs/gruber-darker-omp): the omp coding agent.
 - [gruber-minimal-obsidian](https://github.com/jaborvs/gruber-minimal-obsidian): a minimal Obsidian theme.
+- [gruber-darker-minimal](https://github.com/jaborvs/gruber-darker-minimal): the zsh prompt.
 
 ## Credits
 
